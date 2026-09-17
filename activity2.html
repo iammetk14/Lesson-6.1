@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form check</title>
+<style>
+body
+{
+background:aliceblue;
+color:darkblue;
+font-family:Arial, sans-serif;
+padding:30px;
+}
+h1{
+color:aqua;
+}
+input{
+color:rgb(1, 84, 187);
+border:2px solid navy;
+font-family: Impact, 'Arial Narrow Bold', sans-serif;
+padding:7px;
+margin:5px;
+width: 270px;
+}
+button{
+color:white;
+background: darkblue;
+padding:4px;
+margin: 6px;
+width:100px;
+}
+#timer{
+color:grey;
+}
+</style>
+</head>
+<body>
+<h1>Lucky Draw!!</h1>
+<p>Guess a number and win prizes if it is correct!!</p>
+<input type="text" id="name" placeholder="Enter your name" required><br>
+<p id="msg-name"></p>
+<input type="number" id="guess" placeholder="Enter a number from 1 to 5" min="1" max="5"><br>
+<p id="msg-guess"></p>
+<button onclick="checkForm()">Submit Guess</button>
+<p id="result"></p>
+<p id="timer"></p>
+<script>
+var seconds=0;
+setInterval(function(){
+seconds= seconds+1;
+document.getElementById("timer").textContent="You have been here for "+seconds+" seconds";
+},1000)
+function checkForm(){
+var name=document.getElementById("name").value;
+}
+</script>
+</body>
+</html>
